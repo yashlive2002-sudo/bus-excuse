@@ -6,6 +6,8 @@
 
 A tiny program that writes the bus's own one-sentence excuse for driving past your stop (the timetable-obsessed, early bus) to `/output/entry.txt`.
 
+The output is a single sentence of 182 characters, UTF-8, no internal full stops.
+
 ## Run it
 
 ```sh
