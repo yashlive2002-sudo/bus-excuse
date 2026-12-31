@@ -3,8 +3,8 @@ import os
 # The bus speaks. One sentence, no periods inside it, no second sentence.
 EXCUSE = (
     "I saw you waving, but I'm four minutes ahead of the timetable and I was raised "
-    "never to arrive anywhere before I'm expected, so I'm circling the roundabout "
-    "until it's socially acceptable to pick you up."
+    "never to turn up anywhere early, so I'm doing laps of the roundabout until "
+    "it's polite to stop for you."
 )
 
 
